@@ -1,0 +1,1 @@
+It was not a very big project because it was for the continuous assessment for my bachelor's. Just Completed it today and now we're experimenting with different models to amuse ourselves and hopefully learn something new.
